@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>project</title>
+    <link rel="stylesheet" href="styles.css" />
+    <meta name="viewport" content='width=device-width, initial-scale=1.0'>
+  </head>
+  <body>
+     <div id="main">
+    <div id='logo'>
+      <img id='logoimg' src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUG_zLcMXCOhm2MW0SGsWAAW7wqhW0S8YAC0GtetcbAg&s=10'>
+    </div>
+    <div class="links"><a href='index.html'>home</a></div>
+    <div id="plearn"><span id='mlearn'>learn</span>
+    <div id='learn'>
+      <div id='plink'><a href='python.html'>python</a></div>
+      <div id='jlink'><a href='js.html'>javascript</a></div>
+      <div id='slink'><a href='sql.html'>SQL</a></div>
+      <div id='rlink'><a href='r.html'>R</a></div>
+    </div>
+    </div>
+    <div id='ppractice'><span id='mpractice'>practice</span>
+    <div id='practice'>
+      <div id='pquizlink'><a href='pythonquiz.html'>quizes on python</a></div>
+      <div id='jsquizlink'><a href='jsquiz.html'>quizes on java script</a></div>
+      <div id='squizlink'><a href='sqlquiz.html'>quizes on SQL</a></div>
+      <div id='rquizlink'><a href='rquiz.html'>quizes on R</a></div>
+    </div>
+    </div>
+    <div class='links'><a href='gpa.html'>calculate GPA</a></div>
+    <div class="links"><a href='aboutus.html'>about us</a></div>
+  </div>
+<section id='python'>
+        <div class='contents'>
+          <div class='topic1'>
+            <h2>python basics</h2>
+          </div>
+          <div class='topic2'>
+            <h2>python function</h2>
+          </div>
+          <div class='topic3'>
+            <h2>python loop</h2>
+          </div>
+          <div class='topic4'>
+            <h2>python list</h2>
+          </div>
+        </div>
+        <div class='notes'>
+          <div class='topic1note'>
+            <h1>python basics</h1>
+            Python is one of the most popular programming languages. It’s simple to use, packed with features and supported by a wide range of libraries and frameworks. Its clean syntax makes it beginner-friendly.
+
+            A high-level language used in data science, automation, AI, web development and more.
+            <br><b>variables in python</b><br>Variables are used to store data that can be referenced and manipulated during program execution. A variable is essentially a name that is assigned to a value.
+
+          Unlike Java and many other languages, Python variables do not require explicit declaration of type.
+          Type of the variable is inferred based on the value assigned
+            <pre>
+            x = 5
+            name = "Alex"  
+            print(x)
+            print(name)</pre><br><pre>output<br>
+            5
+            Alex</pre>
+            <br>declaring a variable in python follows the same rule as other programming languages<br><pre>
+              1name = "Error"  # Starts with a digit
+              class = 10       # class is a reserved keyword
+              user-name = "Doe"  # Contains a hyphen</pre>
+              <b>input/output</b><br>The print() function is used for output in various formats and the input() function enables interaction with users.
+              <br>Python's input() function is used to take user input. By default, it returns the user input in form of a string. 
+              <br><pre>
+                name = input("Enter your name: ")
+                print("Hello,", name, "! Welcome!")</pre>
+                <br><pre>output: <br>
+                Enter your name: GeeksforGeeks
+                Hello, GeeksforGeeks ! Welcome!</pre>
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/xkZMUX_oQX4?si=LLdH0cm-5FUg-Izk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <div class='topic2note'>
+            <h1>python function</h1>
+            Python functions are reusable blocks of code used to perform a specific task. They help organize programs into smaller sections and execute the same logic whenever needed by calling the function.
+            <br>A function can be defined using def keyword. Below is the syntax to define a function:
+            <br><img src='https://media.geeksforgeeks.org/wp-content/uploads/20260728103444299464/z_z.webp'>
+            <br><b>syntax</b><br><pre>def function_name(arguments):
+              # function body
+              return value</pre><br><b>Example: In this example, function checks whether the number passed as an argument is even or odd.</b><br>
+                      <pre>
+            def evenOdd(x):
+                if (x % 2 == 0):
+                  return "Even"
+                else:
+                  return "Odd"
+
+            print(evenOdd(16))
+            print(evenOdd(7))</pre><br><pre>output<br>
+            Even
+            Odd</pre><br><b>ex2:</b><br><pre>
+              def student(fname, lname):
+                  print(fname, lname)
+
+            student(fname='Geeks', lname='Practice')
+            student(lname='Practice', fname='Geeks')</pre><br><pre>output: <br>Geeks Practice
+Geeks Practice</pre><br><b>ex3:</b><br>
+<pre>def nameAge(name, age):
+    print("Hi, I am", name)
+    print("My age is ", age)
+
+print("Case-1:")
+nameAge("Olivia", 27)
+
+print("Case-2:")
+nameAge(27, "Olivia")</pre><br><pre>output: <br>Case-1:
+Hi, I am Olivia
+My age is  27
+Case-2:
+Hi, I am 27
+My age is  Olivia</pre><br>note: In Case-1, values match the correct parameters.
+In Case-2, values are swapped because the order changed.
+<iframe width="560" height="315" src="https://www.youtube.com/embed/u-OmVr_fT4s?si=AuGTwjgYaG6Hzxvi" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <div class='topic3note'>
+            <h1>python loop</h1>
+            Loops are used to execute a block of code repeatedly until a condition is met or all items in a sequence are processed. The main types are For loops (iterating over sequences) and While loops (executing code based on a condition).
+            <br><b>1. for loop</b><br>For loops is used to iterate over a sequence such as a list, tuple, string or range. It executes a block of code once for each item in the sequence.
+                <br><img src='https://media.geeksforgeeks.org/wp-content/uploads/20260831111347662189/image_180.webp'><br>
+
+            <br><b>example</b><br><pre>n = 4
+for i in range(0, n):
+    print(i)</pre><br><pre>0
+1
+2
+3</pre><br><b>explanation</b><br>n = 4 stores the ending value for the loop.
+range(0, n) generates numbers from 0 to 3.
+for i in range(0, n): iterates through each number in the range.
+        <br> <b>while loop</b><br>While loop repeatedly executes a block of code as long as the given condition remains true. When the condition becomes false, the line immediately after the loop in the program is executed.
+        <br><img src='https://media.geeksforgeeks.org/wp-content/uploads/20260318151954555876/ff.webp'><br>
+        <b>example</b><br><pre>cnt = 0
+while (cnt < 3):
+    cnt = cnt + 1
+    print("Hello Geek")</pre><br><pre>output: <br>Hello Geek
+Hello Geek
+Hello Geek</pre><br><b>explanation</b><br>cnt = 0 initializes the counter variable.
+while (cnt < 3): runs the loop while the condition is true.
+cnt = cnt + 1 increases the counter value by 1.
+<iframe width="560" height="315" src="https://www.youtube.com/embed/94UHCEmprCY?si=C-DKlvq1f-ntfBzd" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <div class='topic4note'>
+            <h1>python list</h1>
+            List is a built-in data structure used to store an ordered collection of items. They are dynamic, resizable and capable of storing multiple data types
+            <img src='https://media.geeksforgeeks.org/wp-content/uploads/20260616120857304215/a_.webp'><br>
+            Lists can be created in several ways, such as using square brackets [], the list() constructor or by repeating elements.
+            <pre>a = [1, 2, 3]
+print(a)
+
+b = ["apple", "banana"]
+print(b)</pre><br><pre>output: <br>[1, 2, 3]
+['apple', 'banana']</pre><br><pre>a = list((1, 2, 3, 'apple', 4.5))  
+print(a)
+
+b = list("GFG")
+print(b)</pre><br><pre>output: <br>[1, 2, 3, 'apple', 4.5]
+['G', 'F', 'G']</pre><br><pre>a = [2] * 5
+b = [0] * 7
+
+print(a)
+print(b)</pre><br><pre>output: <br>[2, 2, 2, 2, 2]
+[0, 0, 0, 0, 0, 0, 0]</pre>
+<a href='https://www.geeksforgeeks.org/python/python-lists/'>click here for more</a><br><br>
+          <iframe width="560" height="315" src="https://www.youtube.com/embed/9OeznAkyQz4?si=zVxenyJpD2ujoo0L" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+        </div>
+      </section>
+    <script src='learn.js'></script>'
+  </body>
+</html>

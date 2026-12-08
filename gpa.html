@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang='en'>
+  <head>
+    <title>GPA CALCULATOR</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1.0'>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="main">
+    <div id='logo'>
+      <img id='logoimg' src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUG_zLcMXCOhm2MW0SGsWAAW7wqhW0S8YAC0GtetcbAg&s=10'>
+    </div>
+    <div class="links"><a href='index.html'>home</a></div>
+    <div id="plearn"><span id='mlearn'>learn</span>
+    <div id='learn'>
+      <div id='plink'><a href='python.html'>python</a></div>
+      <div id='jlink'><a href='js.html'>javascript</a></div>
+      <div id='slink'><a href='sql.html'>SQL</a></div>
+      <div id='rlink'><a href='r.html'>R</a></div>
+    </div>
+    </div>
+    <div id='ppractice'><span id='mpractice'>practice</span>
+    <div id='practice'>
+      <div id='pquizlink'><a href='pythonquiz.html'>quizes on python</a></div>
+      <div id='jsquizlink'><a href='jsquiz.html'>quizes on java script</a></div>
+      <div id='squizlink'><a href='sqlquiz.html'>quizes on SQL</a></div>
+      <div id='rquizlink'><a href='rquiz.html'>quizes on R</a></div>
+    </div>
+    </div>
+    <div class='links'><a href='gpa.html'>calculate GPA</a></div>
+    <div class="links"><a href='aboutus.html'>about us</a></div>
+  </div>
+  <div id='body'>
+    <form name='gpa' id='gpa'>
+      <h1 class="title">Welcome to GPA calulator!</h1>
+      <input  name='score' type='number' placeholder='enter course1 score'>
+      <input  name='credit' type='number' placeholder='the credit hour for score1'><br>
+      <input name='score' type='number' placeholder='enter course2 score'>
+      <input  name='credit' type='number' placeholder='the credit hour for score2'><br>
+      <input name='score' type='number' placeholder='enter course3 score'>
+      <input name='credit' type='number' placeholder='the credit hour for score3'><br>
+      <input name='score' type='number' placeholder='enter course4 score'>
+      <input name='credit' type='number' placeholder='the credit hour for score4'><br>
+      <input name='score' type='number' placeholder='enter course5 score'>
+      <input name='credit' type='number' placeholder='the credit hour for score5'><br>
+      <input name='score' type='number' placeholder='enter course6 score'>
+      <input name='credit' type='number' placeholder='the credit hour for score6'><br>
+      <input name='score' type='number' placeholder='enter course7 score'>
+      <input name='credit' type='number' placeholder='the credit hour for score7'><br>
+      <input name='score' type='number' placeholder='enter course8 score'>
+      <input name='credit' type='number' placeholder='the credit hour for score8'><br>
+      <input name='score' type='number' placeholder='enter course9 score'>
+      <input name='credit' type='number' placeholder='the credit hour for score9'><br>
+      <input name='score' type='number' placeholder='enter course10 score'>
+      <input name='credit' type='number' placeholder='the credit hour for score10'><br>
+      <input name='score' type='number' placeholder='enter course11 score'>
+      <input name='credit' type='number' placeholder='the credit hour for score11'><br>
+      <input name='score' type='number' placeholder='enter course12 score'>
+      <input name='credit' type='number' placeholder='the credit hour for score12'><br><br>
+      <input id='normalgpa' type='button' value='calculate GPA' onclick='calcgpa()'><br>
+      <p id='newgpa'></p>
+      <p id='pastegpa'></p><br>      
+    </form>
+    <div id='disclaim'>
+      <b>disclaimer:</b><br>
+      this gpa calcualtor uses the following procedures
+      <ol>
+         <li>any score value greater than 85 weighs 4</li>
+        <li>any score value between 84 and 80 weighs 3.75</li>
+        <li>any score value between 79 and 75 weighs 3.5</li>
+        <li>any score value between 74 and 70 weighs 3</li>
+        <li>any score value between 69 and 65 weighs 2.75</li>
+        <li>any score value between 64 and 60 weighs 2.5</li>
+        <li>any score value between 59 and 55 weighs 2</li>
+        <li>any score value between 54 and 50 weighs 1.75</li>
+        <li>any score value between 49 and 45 weighs 1.5</li>
+        <li>any score value between 44 and 40 weighs 1</li>
+        <li>any score value lessthan 40 weighs 0</li>
+      </ol>
+      <b>if you want to calculate your gpa using different procedure, <span id='clickgpa' style='color: red; font-size: xx-large; cursor: pointer;'>click here</span></b>
+    </div>
+    <div id='different'>
+      enter the weight of scores which are different only<br>
+      left the weights unfilled for scores lessthan the minimum score from your records<br><br>
+    <input type='number' name='weight' placeholder="weight of scores greater than 90"><br><br>
+    <input type='number' name='weight' placeholder="weight of scores greater than 85"><br><br>
+    <input type='number' name='weight' placeholder="weight of scores greater than 80"><br><br>
+    <input type='number' name='weight' placeholder="weight of scores greater than 75"><br><br>
+    <input type='number' name='weight' placeholder="weight of scores greater than 70"><br><br>
+    <input type='number' name='weight' placeholder="weight of scores greater than 65"><br><br>
+    <input type='number' name='weight' placeholder="weight of scores greater than 60"><br><br>
+    <input type='number' name='weight' placeholder="weight of scores greater than 55"><br><br>
+    <input type='number' name='weight' placeholder="weight of scores greater than 50"><br><br>
+    <input type='number' name='weight' placeholder="weight of scores greater than 45"><br><br>
+    <input type='number' name='weight' placeholder="weight of scores less than 40"><br><br>
+    <input type='button' value='continue' onclick='continuegpa()'>
+    </div>      
+  </div>
+      <script src="gpa.js"></script>
+  </body>
+</html>

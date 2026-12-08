@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>project</title>
+    <link rel="stylesheet" href="styles.css" />
+    <meta name="viewport" content='width=device-width, initial-scale=1.0'>
+    <script src='test.js'></script>'
+  </head>
+  <body>
+     <div id="main">
+    <div id='logo'>
+      <img id='logoimg' src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUG_zLcMXCOhm2MW0SGsWAAW7wqhW0S8YAC0GtetcbAg&s=10'>
+    </div>
+    <div class="links"><a href='index.html'>home</a></div>
+    <div id="plearn"><span id='mlearn'>learn</span>
+    <div id='learn'>
+      <div id='plink'><a href='python.html'>python</a></div>
+      <div id='jlink'><a href='js.html'>javascript</a></div>
+      <div id='slink'><a href='sql.html'>SQL</a></div>
+      <div id='rlink'><a href='r.html'>R</a></div>
+    </div>
+    </div>
+    <div id='ppractice'><span id='mpractice'>practice</span>
+    <div id='practice'>
+      <div id='pquizlink'><a href='pythonquiz.html'>quizes on python</a></div>
+      <div id='jsquizlink'><a href='jsquiz.html'>quizes on java script</a></div>
+      <div id='squizlink'><a href='sqlquiz.html'>quizes on SQL</a></div>
+      <div id='rquizlink'><a href='rquiz.html'>quizes on R</a></div>
+    </div>
+    </div>
+    <div class='links'><a href='gpa.html'>calculate GPA</a></div>
+    <div class="links"><a href='aboutus.html'>about us</a></div>
+  </div>
+<section id='sqlquiz'>
+      <h1>welcome to our SQL quiz</h1>
+      <div class='q1'>
+        1. What does SQL stand for?<br>
+        <input type='radio' name='q1s' value='q1a' id='q1a'>
+        <label for='q1a'>Simple Query Language</label><br>
+        <input type='radio' name='q1s' value='q1b' id='q1b'>
+        <label for='q1b'>Standard query Language</label><br>
+        <input type='radio' name='q1s' value='q1c' id='q1c'>
+        <label for='q1c'>Structured Query Language</label><br>
+        <input type='radio' name='q1s' value='q1d' id='q1d'>
+        <label for='q1d'>System Query Logic</label><br>
+        <button onclick="submit1('q1s', 'q1c', 'SQL stands for Structured Query Language. It is a language used to communicate with databases.')">submit</button>
+      </div>
+      <div class='q2'>
+        2. Which SQL command is used to retrieve data?<br>
+        <input type='radio' name='q2S' value='q2a' id='q2a'>
+        <label for='q2a'>SELECT</label><br>
+        <input type='radio' name='q2S' value='q2b' id='q2b'>
+        <label for='q2b'>DISPLAY</label><br>
+        <input type='radio' name='q2S' value='q2c' id='q2c'>
+        <label for='q2c'>INSERT</label><br>
+        <input type='radio' name='q2S' value='q2d' id='q2d'>
+        <label for='q2d'>RETRIEVE</label><br>
+        <button onclick='submit2("q2S", "q2a", "SELECT is used to retrieve data from a table. Retrieve means to get or display data.")'>submit</button>
+      </div>
+      <div class='q3'>
+        3. Which command adds new records to a table?<br>
+        <input type='radio' name='q3s' value='q3a' id='q3a'>
+        <label for='q3a'>CREATE</label><br>
+        <input type='radio' name='q3s' value='q3b' id='q3b'>
+        <label for='q3b'>ADD</label><br>
+        <input type='radio' name='q3s' value='q3c' id='q3c'>
+        <label for='q3c'>INSERT</label><br>
+        <input type='radio' name='q3s' value='q3d' id='q3d'>
+        <label for='q3d'>NEW</label><br>
+        <button onclick='submit3("q3s", "q3c", "INSERT is used to add new records into a table. Record means a row of data.")'>submit</button>
+      </div>
+      <div class='q4'>
+        4. Which command changes existing records?<br>
+        <input type='radio' name='q4s' value='q4a' id='q4a'>
+        <label for='q4a'>UPDATE</label><br>
+        <input type='radio' name='q4s' value='q4b' id='q4b'>
+        <label for='q4b'>CHANGE</label><br>
+        <input type='radio' name='q4s' value='q4c' id='q4c'>
+        <label for='q4c'>ALTER</label><br>
+        <input type='radio' name='q4s' value='q4d' id='q4d'>
+        <label for='q4d'>UPGRADE</label><br>
+        <button onclick='submit4("q4s", "q4a", "UPDATE is used to modify existing data. Modify means to change.")'>submit</button>
+      </div>
+      <div class='q5'>
+        5. Which SQL command removes records from a table?<br>
+        <input type='radio' name='q5s' value='q5a' id='q5a'>
+        <label for='q5a'>DELETE</label><br>
+        <input type='radio' name='q5s' value='q5b' id='q5b'>
+        <label for='q5b'>CLEAR</label><br>
+        <input type='radio' name='q5s' value='q5c' id='q5c'>
+        <label for='q5c'>REMOVE</label><br>
+        <input type='radio' name='q5s' value='q5d' id='q5d'>
+        <label for='q5d'>UPDATE</label><br>
+        <button onclick='submit5("q5s", "q5a", "DELETE is used to remove records from a table.")'>submit</button>
+      </div>
+        <div id="pastearea">
+        <span id='pastep'></span>
+        <span id="pasten"></span>
+        <span id='paste'></span>
+        <span id='pasted'></span>
+        </div>
+    </section>
+    <script src='practice.js'></script>'
+  </body>
+</html>

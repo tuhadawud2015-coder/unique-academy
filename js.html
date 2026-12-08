@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>project</title>
+    <link rel="stylesheet" href="styles.css" />
+    <meta name="viewport" content='width=device-width, initial-scale=1.0'>
+  </head>
+  <body>
+     <div id="main">
+    <div id='logo'>
+      <img id='logoimg' src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUG_zLcMXCOhm2MW0SGsWAAW7wqhW0S8YAC0GtetcbAg&s=10'>
+    </div>
+    <div class="links"><a href='index.html'>home</a></div>
+    <div id="plearn"><span id='mlearn'>learn</span>
+    <div id='learn'>
+      <div id='plink'><a href='python.html'>python</a></div>
+      <div id='jlink'><a href='js.html'>javascript</a></div>
+      <div id='slink'><a href='sql.html'>SQL</a></div>
+      <div id='rlink'><a href='r.html'>R</a></div>
+    </div>
+    </div>
+    <div id='ppractice'><span id='mpractice'>practice</span>
+    <div id='practice'>
+      <div id='pquizlink'><a href='pythonquiz.html'>quizes on python</a></div>
+      <div id='jsquizlink'><a href='jsquiz.html'>quizes on java script</a></div>
+      <div id='squizlink'><a href='sqlquiz.html'>quizes on SQL</a></div>
+      <div id='rquizlink'><a href='rquiz.html'>quizes on R</a></div>
+    </div>
+    </div>
+    <div class='links'><a href='gpa.html'>calculate GPA</a></div>
+    <div class="links"><a href='aboutus.html'>about us</a></div>
+  </div>
+ <section id='js'>
+        <div class='contents'>
+          <div class='topic1'>
+            <h2>javascript variable</h2>
+          </div>
+          <div class='topic2'>
+            <h2>javascript function</h2>
+          </div>
+          <div class='topic3'>
+            <h2>javascript loop</h2>
+          </div>
+          <div class='topic4'>
+            <h2>javascript arrays</h2>
+          </div>
+        </div>
+        <div class='notes'>
+          <div class='topic1note'>
+            <h1>javascript variables</h1>
+            Variables in JavaScript are used to store data values. They can be declared in different ways depending on how the value should behave.
+
+              <br>Variables can be declared using var, let, or const.
+              <br>JavaScript is dynamically typed, so types are decided at runtime.
+              <br>You don’t need to specify a data type when creating a variable.
+            <pre>// Old style
+              var a = 10    
+
+              // Prferred for non-const
+              let b = 20;    
+
+              // Preferred for const (cannot be changed)
+              const c = 30;  
+
+              console.log(a);
+              console.log(b);
+              console.log(c);</pre>
+              <b>Rules for Naming Variables</b><br>
+                When naming variables in JavaScript, follow these rules
+                  <ol>
+                <li>Variable names must begin with a letter, underscore (_), or dollar sign ($).</li>
+                <li>Subsequent characters can be letters, numbers, underscores, or dollar signs.</li>
+                <li>Variable names are case-sensitive (e.g., age and Age are different variables).</li>
+                <li>Reserved keywords (like function, class, return, etc.) cannot be used as variable names.</li>
+                </ol>
+              <pre>let userName = "Suman";  // Valid
+                let $price = 100;         // Valid
+                let _temp = 0;            // Valid
+                let 123name = "Ajay";    // Invalid
+                let function = "gfg"; // Invalid</pre>
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/7xStNKTM3bE?si=cBlL74gz9zNvRx52" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <div class='topic2note'>
+            <h1>javascript function</h1>
+            <section id="functions">
+            <p>Functions in JavaScript are reusable blocks of code designed to perform specific tasks. They allow you to organize, reuse, and modularize code. They can take inputs, perform actions, and return outputs.</p>
+            <br><img src='https://media.geeksforgeeks.org/wp-content/uploads/20250913153204369940/function1.webp'>
+            <br><b>Example</b>
+            <pre>function greet(name) {   // 'name' is a parameter
+                console.log("Hello " + name);
+              }
+
+              greet("Alice");  // "Alice" is the argument</pre>
+                        <b>Parameter</b>: name (placeholder inside the function).<br>
+              <b>Argument</b>: "Alice" (real value given at call time).
+                        Return Statement<br>
+              The return statement is used to send a result back from a function.
+                        example
+                        <pre>function add(a, b) {
+                return a + b; // returns the sum
+              }
+
+              let result = add(5, 10);
+              console.log(result);</pre>
+              <b>Nested Functions</b><br>
+              Functions defined within other functions are called nested functions. They have access to the variables of their parent function.
+          example
+          <pre>function outerFun(a) {
+              function innerFun(b) {
+                  return a + b;
+              }
+              return innerFun;
+          }
+
+          const addTen = outerFun(10);
+          console.log(addTen(5));</pre>
+          <iframe width="560" height="315" src="https://www.youtube.com/embed/N8ap4k_1QEQ?si=tcsm3WC7L9Mn4dEo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <div class='topic3note'>
+            <h1>javascript loop</h1>
+            Loops in JavaScript allow a block of code to run multiple times as long as a given condition is satisfied. They help reduce repetition and make programs more efficient and organized.
+            <ol>
+              <li><b>for Loop</b><br>The for loop repeats a block of code a specific number of times. It contains initialization, condition, and increment/decrement in one line.<br><b>syntax</b><br><pre>for (initialization; condition; increment/decrement)  {  <br> // Code to execute<br>}</pre><br><b>example</b>: The below JavaScript program for loop runs from i = 1 to i = 3, incrementing i by 1 each time, and prints "Count:" followed by the current value of i.<br><pre>for (let i = 1; i <= 3; i++) {<br>console.log("Count:", i);<br>}</pre></li>
+              <li><b>while loop:</b><br>The while loop executes as long as the condition is true. It can be thought of as a repeating if statement. <br><b>syntax</b><br><pre>while (condition) {<br>// Code to execute<br>}</pre><br><b>eaxmple: </b>The below JavaScript program while loop prints "Number:" followed by i repeatedly while i is less than 3, incrementing i by 1 each time.<br><pre>let i = 0;while (i < 3) {<br>console.log("Number:", i);i++;<br>}</pre></li>
+              <li><b>do-while loop</b><br>The do-while loop is similar to while loop except it executes the code block at least once before checking the condition.<br><b>syntax</b><br><pre>do {<br>// Code to execute<br>} while (condition);</pre><br><b>example: </b>The below JavaScript program do-while loop prints "Iteration:" followed by i, increments i by 1, and repeats the process while i is less than 3, ensuring the block runs at least once.<br><pre>let i = 0;<br>do { <br>console.log("Iteration:", i);<br>i++;<br>} while (i < 3);</pre></li>
+            </ol>
+          <iframe width="560" height="315" src="https://www.youtube.com/embed/s9wW2PpJsmQ?si=LBh4WxuwEHKuvNjZ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <div class='topic4note'>
+            <h1>javascript arrays</h1>
+            In JavaScript, an array is an ordered list of values. Each value, known as an element, is assigned a numeric position in the array called its index.
+
+              <br>The indexing starts at 0, so the first element is at position 0, the second at position 1, and so on.
+              <br>Arrays can hold any type of data-such as numbers, strings, objects, or even other arrays-making them a flexible and essential part of JavaScript programming.
+              <img src='https://media.geeksforgeeks.org/wp-content/uploads/20250923213516420830/javascript_array.webp'>
+            <pre>// Creating array
+              let numbers = [2, 4 , 8, 12, 16];
+              //Printing array
+              console.log(numbers);</pre>
+              <br><b>Accessing Elements of an Array</b><br>Any element in the array can be accessed using the index number. The index in the arrays starts with 0.
+              <pre>// Creating an Array and Initializing with Values<br>
+              let a = ["HTML", "CSS", "JS"];<br>
+
+              // Accessing Array Elements<br>
+              console.log(a[0]);<br>
+              console.log(a[1]);</pre>
+              <b>Modifying the Array Elements</b><br>Elements in an array can be modified by assigning a new value to their corresponding index.
+                <pre>// Creating an Array and Initializing with Values
+                let a = ["HTML", "CSS", "JS"];<br>
+                console.log(a);<br>
+                a[1]= "Bootstrap";<br>
+                console.log(a);</pre>
+                <a href='https://www.geeksforgeeks.org/javascript/javascript-arrays/' target='_blank'>learn more about arrays</a><br><br>
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/oigfaZ5ApsM?si=Ppw6iE-gKcZP4M9A" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+        </div>
+      </section>
+    <script src='learn.js'></script>'
+    </body>
+</html>

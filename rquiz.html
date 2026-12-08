@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>project</title>
+    <link rel="stylesheet" href="styles.css" />
+    <meta name="viewport" content='width=device-width, initial-scale=1.0'>
+  </head>
+  <body>
+     <div id="main">
+    <div id='logo'>
+      <img id='logoimg' src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUG_zLcMXCOhm2MW0SGsWAAW7wqhW0S8YAC0GtetcbAg&s=10'>
+    </div>
+    <div class="links"><a href='index.html'>home</a></div>
+    <div id="plearn"><span id='mlearn'>learn</span>
+    <div id='learn'>
+      <div id='plink'><a href='python.html'>python</a></div>
+      <div id='jlink'><a href='js.html'>javascript</a></div>
+      <div id='slink'><a href='sql.html'>SQL</a></div>
+      <div id='rlink'><a href='r.html'>R</a></div>
+    </div>
+    </div>
+    <div id='ppractice'><span id='mpractice'>practice</span>
+    <div id='practice'>
+      <div id='pquizlink'><a href='pythonquiz.html'>quizes on python</a></div>
+      <div id='jsquizlink'><a href='jsquiz.html'>quizes on java script</a></div>
+      <div id='squizlink'><a href='sqlquiz.html'>quizes on SQL</a></div>
+      <div id='rquizlink'><a href='rquiz.html'>quizes on R</a></div>
+    </div>
+    </div>
+    <div class='links'><a href='gpa.html'>calculate GPA</a></div>
+    <div class="links"><a href='aboutus.html'>about us</a></div>
+  </div>
+    
+    <section id='rquiz'>
+      <h1>welcome to our R quiz</h1>
+      <div class='q1'>
+        1.which symbol is used for assignment?<br>
+        <input type='radio' name='q1r' value='q1a' id='q1a'>
+        <label for='q1a'>=</label><br>
+        <input type='radio' name='q1r' value='q1b' id='q1b'>
+        <label for='q1b'>&lt;-</label><br>
+        <input type='radio' name='q1r' value='q1c' id='q1c'>
+        <label for='q1c'>:=</label><br>
+        <input type='radio' name='q1r' value='q1d' id='q1d'>
+        <label for='q1d'>-&gt;</label><br>
+        <button onclick="submit1('q1r', 'q1b', 'The assignment symbol <- is used to assign or store a value in a variable in R programming.')">submit</button>
+      </div>
+      <div class='q2'>
+        2.what does the function c( ) do in R?<br>
+        <input type='radio' name='q2r' value='q2a' id='q2a'>
+        <label for='q2a'>performs calculation operations</label><br>
+        <input type='radio' name='q2r' value='q2b' id='q2b'>
+        <label for='q2b'>combines values into a vectors</label><br>
+        <input type='radio' name='q2r' value='q2c' id='q2c'>
+        <label for='q2c'>creates a loop</label><br>
+        <input type='radio' name='q2r' value='q2d' id='q2d'>
+        <label for='q2d'>clears the console</label><br>
+        <button onclick='submit2("q2r", "q2b", "The c() function means combine. It is used to combine multiple values into a single vector.")'>submit</button>
+      </div>
+      <div class='q3'>
+        3.w/h of the ff is the correct way to check the structures of an object in R?<br>
+        <input type='radio' name='q3r' value='q3a' id='q3a'>
+        <label for='q3a'>summary( )</label><br>
+        <input type='radio' name='q3r' value='q3b' id='q3b'>
+        <label for='q3b'>str()</label><br>
+        <input type='radio' name='q3r' value='q3c' id='q3c'>
+        <label for='q3c'>head( )</label><br>
+        <input type='radio' name='q3r' value='q3d' id='q3d'>
+        <label for='q3d'>class( )</label><br>
+        <button onclick='submit3("q3r", "q3b", "The str() function is used to display the internal structure of an object in R. It helps us understand the type and organization of data.")'>submit</button>
+      </div>
+      <div class='q4'>
+        4.what is the default file extension for an R script?<br>
+        <input type='radio' name='q4r' value='q4a' id='q4a'>
+        <label for='q4a'>.R</label><br>
+        <input type='radio' name='q4r' value='q4b' id='q4b'>
+        <label for='q4b'>.rmd</label><br>
+        <input type='radio' name='q4r' value='q4c' id='q4c'>
+        <label for='q4c'>.rds</label><br>
+        <input type='radio' name='q4r' value='q4d' id='q4d'>
+        <label for='q4d'>.text</label><br>
+        <button onclick='submit4("q4r", "q4a", "the .R extension is used to save R programming script files. It identifies a file containing R code.")'>submit</button>
+      </div>
+      <div class='q5'>
+        5.which function is used to read a CSV file into R?<br>
+        <input type='radio' name='q5r' value='q5a' id='q5a'>
+        <label for='q5a'>read.table()</label><br>
+        <input type='radio' name='q5r' value='q5b' id='q5b'>
+        <label for='q5b'>read.CSV()</label><br>
+        <input type='radio' name='q5r' value='q5c' id='q5c'>
+        <label for='q5c'>load.CSV()</label><br>
+        <input type='radio' name='q5r' value='q5d' id='q5d'>
+        <label for='q5d'>import.CSV()</label><br>
+        <button onclick='submit5("q5r", "q5b", "The read.csv() function is used to import data from a CSV (Comma-Separated Values) file into R.")'>submit</button>
+      </div>
+      <div id="pastearea">
+      <span id='pastep'></span>
+      <span id="pasten"></span>
+      <span id='paste'></span>
+      <span id='pasted'></span>
+      </div>
+    </section>
+  <script src='practice.js'></script>
+  </body>
+</html>

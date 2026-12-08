@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>project</title>
+    <link rel="stylesheet" href="styles.css" />
+    <meta name="viewport" content='width=device-width, initial-scale=1.0'>
+  </head>
+  <body>
+     <div id="main">
+    <div id='logo'>
+      <img id='logoimg' src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUG_zLcMXCOhm2MW0SGsWAAW7wqhW0S8YAC0GtetcbAg&s=10'>
+    </div>
+    <div class="links"><a href='index.html'>home</a></div>
+    <div id="plearn"><span id='mlearn'>learn</span>
+    <div id='learn'>
+      <div id='plink'><a href='python.html'>python</a></div>
+      <div id='jlink'><a href='js.html'>javascript</a></div>
+      <div id='slink'><a href='sql.html'>SQL</a></div>
+      <div id='rlink'><a href='r.html'>R</a></div>
+    </div>
+    </div>
+    <div id='ppractice'><span id='mpractice'>practice</span>
+    <div id='practice'>
+      <div id='pquizlink'><a href='pythonquiz.html'>quizes on python</a></div>
+      <div id='jsquizlink'><a href='jsquiz.html'>quizes on java script</a></div>
+      <div id='squizlink'><a href='sqlquiz.html'>quizes on SQL</a></div>
+      <div id='rquizlink'><a href='rquiz.html'>quizes on R</a></div>
+    </div>
+    </div>
+    <div class='links'><a href='gpa.html'>calculate GPA</a></div>
+    <div class="links"><a href='aboutus.html'>about us</a></div>
+  </div>
+      <section id='sql'>
+        <div class='contents'>
+          <div class='topic1'>
+            <h2>SQL introduction</h2>
+          </div>
+          <div class='topic2'>
+            <h2>SQL constraints</h2>
+          </div>
+          <div class='topic3'>
+            <h2>SQL commands</h2>
+          </div>
+          <div class='topic4'>
+            <h2>SQL functions</h2>
+          </div>
+        </div>
+        <div class='notes'>
+          <div class='topic1note'>
+            <h1>SQL introduction</h1>
+            <p>
+            SQL stands for Structured Query Language.
+            It is used to communicate with databases.
+            We use SQL to create, store, retrieve,
+            update and delete data.
+        </p><p>A database is an organized collection of related data stored electronically and accessed through a computer system.understand databases and how they store data.</p>
+           <p>DBMS is software that allows users to create, store, organize, retrieve, update and manage data in a database Learn about Database Management Systems.</p>
+          <p>
+        Data types define the kind of values
+        that can be stored in a database column.
+    </p>
+
+    <h3>Types of SQL Data Types</h3>
+
+    <h4>1. INT</h4>
+    <p>INT is used to store whole numbers.</p>
+    <p>Example: 10, 20, 100</p>
+
+    <h4>2. VARCHAR</h4>
+    <p>VARCHAR is used to store variable-length text.</p>
+    <p>Example: Abel, Hana, Ethiopia</p>
+
+    <h4>3. CHAR</h4>
+    <p>CHAR is used to store fixed-length text.</p>
+    <p>Example: ABC</p>
+
+    <h4>4. DATE</h4>
+    <p>DATE is used to store date values.</p>
+    <p>Example: 2026-11-29</p>
+
+    <h4>5. FLOAT</h4>
+    <p>FLOAT is used to store approximate decimal numbers.</p>
+    <p>Example: 3.14, 5.6</p>
+
+    <h4>6. BOOLEAN</h4>
+    <p>BOOLEAN represents logical values such as TRUE and FALSE.</p>
+          <b>example</b><br>
+          <pre>
+          CREATE TABLE Students (
+              ID INT,
+              Name VARCHAR(50),
+              Age INT,
+              BirthDate DATE,
+              Grade FLOAT
+          );
+    </pre>
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/zpnHsWOy0RY?si=UThCggfnSysW8KdX" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <div class='topic2note'>
+            <h1>SQL constraints</h1>
+                <p>
+            In SQL, constraints are rules applied
+            to table columns to control the type
+                          of data that can be stored in a table.
+                  </p>
+
+                  <h3>Types of SQL Constraints</h3>
+
+                  <h4>1. PRIMARY KEY</h4>
+                  <p>Uniquely identifies each record in a table.</p>
+              <h4>2. FOREIGN KEY</h4>
+                  <p>Creates a relationship between two tables.</p>
+
+                  <h4>3. NOT NULL</h4>
+                  <p>Ensures that a column cannot contain NULL values.</p>
+
+                  <h4>4. UNIQUE</h4>
+                  <p>Ensures that all values in a column are different.</p>
+
+                  <h4>5. CHECK</h4>
+                  <p>Ensures that values satisfy a specified condition.</p>
+
+                  <h4>6. DEFAULT</h4>
+                  <p>Provides a default value when no value is specified.</p>
+
+                  <h3>SQL Example</h3>
+
+                  <pre>
+              CREATE TABLE Students (
+                  ID INT PRIMARY KEY,
+                  Name VARCHAR(50) NOT NULL,
+                  Email VARCHAR(100) UNIQUE,
+                  Age INT CHECK (Age >= 18),
+                  Country VARCHAR(50) DEFAULT 'Ethiopia'
+              );
+                  </pre>
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/KqBiGOdce74?si=QcW6lVeoqYqbhyFN" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <div class='topic3note'>
+            <h1>SQL commands</h1>
+                        <p>
+                    SQL commands are instructions used to
+                    communicate with a database and perform
+                    different operations.
+                </p>
+
+                <h3>Types of SQL Commands</h3>
+
+                <h4>1. DDL - Data Definition Language</h4>
+                <p>Used to define and modify database structure.</p>
+                <ul>
+                    <li>CREATE</li>
+                    <li>ALTER</li>
+                    <li>DROP</li>
+                    <li>TRUNCATE</li>
+                </ul>
+
+                <h4>2. DML - Data Manipulation Language</h4>
+                <p>Used to manipulate data in database tables.</p>
+                <ul>
+                    <li>INSERT</li>
+                    <li>UPDATE</li>
+                    <li>DELETE</li>
+                </ul>
+
+                <h4>3. DQL - Data Query Language</h4>
+                <p>Used to retrieve data from a database.</p>
+                <ul>
+                    <li>SELECT</li>
+                </ul>
+
+                <h4>4. DCL - Data Control Language</h4>
+                <p>Used to control database permissions.</p>
+                <ul>
+                    <li>GRANT</li>
+                    <li>REVOKE</li>
+                </ul>
+
+                <h4>5. TCL - Transaction Control Language</h4>
+                <p>Used to manage database transactions.</p>
+                <ul>
+                    <li>COMMIT</li>
+                    <li>ROLLBACK</li>
+                    <li>SAVEPOINT</li>
+                            </ul>
+                      <h2>SQL Code Examples</h2>
+                        <h3>Example 1: Create a Table</h3>
+
+                        <pre>
+            CREATE TABLE Students (
+                ID INT,
+                Name VARCHAR(50),
+                Age INT
+            );
+                        </pre>
+                        <h3>Example 2: Insert Data</h3>
+
+                        <pre>
+            INSERT INTO Students
+            VALUES (1, 'Abebe', 20);
+                        </pre>
+                        <h3>Example 3: Display Data</h3>
+
+                        <pre>
+            SELECT * FROM Students;
+                        </pre>
+                        <iframe width="560" height="315" src="https://www.youtube.com/embed/BxZOqy3Bnl0?si=9WBWZ0DMcUlCnz43" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <div class='topic4note'>
+            <h1>SQL functions</h1>
+             <h3>Meaning of SQL Functions</h3>
+
+                <p>
+                    SQL functions are built-in operations
+                    used to perform calculations, manipulate
+                    data, and return results from a database.
+                </p>
+
+                <h3>Types of SQL Functions</h3>
+
+                <h4>1. Aggregate Functions</h4>
+
+                <p>
+                    Aggregate functions perform calculations
+                    on a group of rows and return a single result.
+                </p>
+
+                <h4>COUNT()</h4>
+                <p>Counts the number of rows.</p>
+
+                <h4>SUM()</h4>
+                <p>Calculates the total sum of values.</p>
+
+                <h4>AVG()</h4>
+                <p>Calculates the average value.</p>
+
+                <h4>MAX()</h4>
+                <p>Returns the maximum value.</p>
+
+                <h4>MIN()</h4>
+                <p>Returns the minimum value.</p>
+
+                <h4>2. Scalar Functions</h4>
+
+                <p>
+                    Scalar functions perform operations
+                    on individual values and return a
+                    single value.
+                </p>
+
+                <h4>UPPER()</h4>
+                <p>Converts text into uppercase letters.</p>
+
+                <h4>LOWER()</h4>
+                <p>Converts text into lowercase letters.</p>
+
+                <h4>LENGTH()</h4>
+                <p>Returns the number of characters.</p>
+
+                <h4>ROUND()</h4>
+                <p>Rounds a number to decimal places.</p>
+
+                <h4>ABS()</h4>
+                <p>Returns the absolute value.</p>
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/ulby6deC8UM?si=kia7eMgH-V6CgfLM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+        </div>
+      </section>
+    <script src='learn.js'></script>'
+  </body>
+</html>
